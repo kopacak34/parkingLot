@@ -1,4 +1,5 @@
-import java.io.File;
+package parking;
+
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.util.Properties;
@@ -10,8 +11,6 @@ public class Main {
         int capacity = 5;
         int maxWait = 3500;
         int carCount = 20;
-        int parkMin = 2000;
-        int parkMax = 6000;
         String logFile = "parking.log";
 
         Properties config = new Properties();
@@ -20,14 +19,13 @@ public class Main {
             capacity = Integer.parseInt(config.getProperty("parking.capacity", String.valueOf(capacity)));
             maxWait = Integer.parseInt(config.getProperty("max.wait.ms", String.valueOf(maxWait)));
             carCount = Integer.parseInt(config.getProperty("cars.count", String.valueOf(carCount)));
-            parkMin = Integer.parseInt(config.getProperty("park.min.ms", String.valueOf(parkMin)));
-            parkMax = Integer.parseInt(config.getProperty("park.max.ms", String.valueOf(parkMax)));
+
             logFile = config.getProperty("log.file", logFile);
         } catch (IOException e) {
             System.out.println("Cannot load config file, using defaults.");
         }
 
-        ParkingLot lot = new ParkingLot(capacity, maxWait, parkMin, parkMax, logFile);
+        ParkingLot lot = new ParkingLot(capacity, maxWait);
         ParkingLotGUI gui = new ParkingLotGUI(lot);
         gui.setVisible(true);
 

@@ -1,3 +1,5 @@
+package parking;
+
 import java.io.IOException;
 import java.util.*;
 import java.util.concurrent.Semaphore;
@@ -11,8 +13,6 @@ public class ParkingLot {
     private final Set<String> leftCars = new HashSet<>();
 
     private final int maxWait;
-    private final int parkMin, parkMax;
-    private final String logFile;
 
     private int totalArrived = 0;
     private int totalParked = 0;
@@ -22,6 +22,9 @@ public class ParkingLot {
     private final List<Long> parkingDurations = new ArrayList<>();
 
     public static final Logger logger = Logger.getLogger(ParkingLot.class.getName());
+
+
+
 
     static {
         try {
@@ -44,12 +47,10 @@ public class ParkingLot {
         }
     }
 
-    public ParkingLot(int capacity, int maxWait, int parkMin, int parkMax, String logFile) {
+    public ParkingLot(int capacity, int maxWait) {
         this.spots = new Semaphore(capacity, true);
         this.maxWait = maxWait;
-        this.parkMin = parkMin;
-        this.parkMax = parkMax;
-        this.logFile = logFile;
+
     }
 
     public void arrive(String carId, ParkingLotGUI gui) {

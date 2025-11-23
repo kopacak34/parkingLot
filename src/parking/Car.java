@@ -1,3 +1,5 @@
+package parking;
+
 public class Car extends Thread {
     private final String id;
     private final ParkingLot lot;
