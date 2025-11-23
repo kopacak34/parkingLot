@@ -31,7 +31,7 @@ public class ParkingLotGUI extends JFrame {
 
     public void updateLists(Collection<String> waiting, Collection<String> parked, Collection<String> left) {
         SwingUtilities.invokeLater(() -> {
-            synchronized (waiting) { // nebo synchronized (this) pokud voláš z ParkingLot
+            synchronized (waiting) {
                 waitingModel.clear();
                 new ArrayList<>(waiting).forEach(waitingModel::addElement);
             }

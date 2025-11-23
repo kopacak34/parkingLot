@@ -10,7 +10,10 @@ public class ParkingLot {
     private final Queue<String> waitingQueue = new LinkedList<>();
     private final Set<String> leftCars = new HashSet<>();
 
-    // statistiky
+    private final int maxWait;
+    private final int parkMin, parkMax;
+    private final String logFile;
+
     private int totalArrived = 0;
     private int totalParked = 0;
     private int totalRejected = 0;
@@ -22,7 +25,7 @@ public class ParkingLot {
 
     static {
         try {
-            // Odstraníme default konzolový handler
+
             Logger rootLogger = Logger.getLogger("");
             Handler[] handlers = rootLogger.getHandlers();
             for (Handler h : handlers) {
@@ -31,8 +34,8 @@ public class ParkingLot {
                 }
             }
 
-            // Přidáme file handler
-            FileHandler fileHandler = new FileHandler("parking.log", true); // true = append
+
+            FileHandler fileHandler = new FileHandler("parking.log", true);
             fileHandler.setFormatter(new SimpleFormatter());
             logger.addHandler(fileHandler);
             logger.setLevel(Level.INFO);
@@ -41,8 +44,12 @@ public class ParkingLot {
         }
     }
 
-    public ParkingLot(int capacity) {
+    public ParkingLot(int capacity, int maxWait, int parkMin, int parkMax, String logFile) {
         this.spots = new Semaphore(capacity, true);
+        this.maxWait = maxWait;
+        this.parkMin = parkMin;
+        this.parkMax = parkMax;
+        this.logFile = logFile;
     }
 
     public void arrive(String carId, ParkingLotGUI gui) {
@@ -55,7 +62,7 @@ public class ParkingLot {
     }
 
     public boolean tryPark(String carId, ParkingLotGUI gui) throws InterruptedException {
-        if (!spots.tryAcquire(3500, TimeUnit.MILLISECONDS)) {
+        if (!spots.tryAcquire(maxWait, TimeUnit.MILLISECONDS)) {
             synchronized(this) {
                 waitingQueue.remove(carId);
                 totalRejected++;
@@ -98,7 +105,7 @@ public class ParkingLot {
     public String report() {
         StringBuilder sb = new StringBuilder();
         sb.append("=============================\n");
-        sb.append("       STATISTIKY PARKOVISTE\n");
+        sb.append("    STATISTIKY PARKOVISTE    \n");
         sb.append("=============================\n");
         sb.append("Celkem aut přijelo: ").append(totalArrived).append("\n");
         sb.append("Celkem aut zaparkovalo: ").append(totalParked).append("\n");
@@ -114,4 +121,5 @@ public class ParkingLot {
         sb.append("=============================\n");
         return sb.toString();
     }
+
 }
