@@ -1,1433 +1,296 @@
-lis 23, 2025 6:40:40 ODP. parking.ParkingLot log
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 6:40:40 ODP. parking.ParkingLot log
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 6:40:40 ODP. parking.ParkingLot log
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 6:40:40 ODP. parking.ParkingLot log
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 6:40:41 ODP. parking.ParkingLot log
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 6:40:41 ODP. parking.ParkingLot log
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 6:40:41 ODP. parking.ParkingLot log
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 6:40:41 ODP. parking.ParkingLot log
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 6:40:41 ODP. parking.ParkingLot log
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 6:40:41 ODP. parking.ParkingLot log
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 6:40:42 ODP. parking.ParkingLot log
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 6:40:42 ODP. parking.ParkingLot log
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 6:40:42 ODP. parking.ParkingLot log
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 6:40:42 ODP. parking.ParkingLot log
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 6:40:43 ODP. parking.ParkingLot log
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 6:40:43 ODP. parking.ParkingLot log
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 6:40:43 ODP. parking.ParkingLot log
-INFO: Auto-2 odjelo.
-lis 23, 2025 6:40:43 ODP. parking.ParkingLot log
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 6:40:43 ODP. parking.ParkingLot log
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 6:40:44 ODP. parking.ParkingLot log
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 6:40:44 ODP. parking.ParkingLot log
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 6:40:44 ODP. parking.ParkingLot log
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-5 odjelo.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-4 odjelo.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-8 zaparkovalo.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-3 odjelo.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 6:40:45 ODP. parking.ParkingLot log
-INFO: Auto-19 přijelo do parkoviště.
-lis 23, 2025 6:40:46 ODP. parking.ParkingLot log
-INFO: Auto-20 přijelo do parkoviště.
-lis 23, 2025 6:40:46 ODP. parking.ParkingLot log
-INFO: Auto-6 odjelo.
-lis 23, 2025 6:40:46 ODP. parking.ParkingLot log
-INFO: Auto-10 zaparkovalo.
-lis 23, 2025 6:40:46 ODP. parking.ParkingLot log
-INFO: Auto-1 odjelo.
-lis 23, 2025 6:40:46 ODP. parking.ParkingLot log
-INFO: Auto-11 zaparkovalo.
-lis 23, 2025 6:40:47 ODP. parking.ParkingLot log
-INFO: Auto-12 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:40:47 ODP. parking.ParkingLot log
-INFO: Auto-13 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:40:47 ODP. parking.ParkingLot log
-INFO: Auto-14 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:40:48 ODP. parking.ParkingLot log
-INFO: Auto-15 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:40:48 ODP. parking.ParkingLot log
-INFO: Auto-16 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:40:48 ODP. parking.ParkingLot log
-INFO: Auto-17 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:40:48 ODP. parking.ParkingLot log
-INFO: Auto-7 odjelo.
-lis 23, 2025 6:40:48 ODP. parking.ParkingLot log
-INFO: Auto-18 zaparkovalo.
-lis 23, 2025 6:40:49 ODP. parking.ParkingLot log
-INFO: Auto-11 odjelo.
-lis 23, 2025 6:40:49 ODP. parking.ParkingLot log
-INFO: Auto-19 zaparkovalo.
-lis 23, 2025 6:40:49 ODP. parking.ParkingLot log
-INFO: Auto-10 odjelo.
-lis 23, 2025 6:40:49 ODP. parking.ParkingLot log
-INFO: Auto-20 zaparkovalo.
-lis 23, 2025 6:40:49 ODP. parking.ParkingLot log
-INFO: Auto-9 odjelo.
-lis 23, 2025 6:40:50 ODP. parking.ParkingLot log
-INFO: Auto-8 odjelo.
-lis 23, 2025 6:40:51 ODP. parking.ParkingLot log
-INFO: Auto-18 odjelo.
-lis 23, 2025 6:40:52 ODP. parking.ParkingLot log
-INFO: Auto-20 odjelo.
-lis 23, 2025 6:40:52 ODP. parking.ParkingLot log
-INFO: Auto-19 odjelo.
-lis 23, 2025 6:40:52 ODP. parking.ParkingLot log
+lis 23, 2025 8:08:15 ODP. parking.ParkingLot arrive
+INFO: Auto-1 has arrived at the parking lot.
+lis 23, 2025 8:08:15 ODP. parking.ParkingLot tryPark
+INFO: Auto-1 has parked.
+lis 23, 2025 8:08:15 ODP. parking.ParkingLot arrive
+INFO: Auto-2 has arrived at the parking lot.
+lis 23, 2025 8:08:15 ODP. parking.ParkingLot tryPark
+INFO: Auto-2 has parked.
+lis 23, 2025 8:08:15 ODP. parking.ParkingLot arrive
+INFO: Auto-3 has arrived at the parking lot.
+lis 23, 2025 8:08:15 ODP. parking.ParkingLot tryPark
+INFO: Auto-3 has parked.
+lis 23, 2025 8:08:16 ODP. parking.ParkingLot arrive
+INFO: Auto-4 has arrived at the parking lot.
+lis 23, 2025 8:08:16 ODP. parking.ParkingLot tryPark
+INFO: Auto-4 has parked.
+lis 23, 2025 8:08:16 ODP. parking.ParkingLot arrive
+INFO: Auto-5 has arrived at the parking lot.
+lis 23, 2025 8:08:16 ODP. parking.ParkingLot tryPark
+INFO: Auto-5 has parked.
+lis 23, 2025 8:08:16 ODP. parking.ParkingLot arrive
+INFO: Auto-6 has arrived at the parking lot.
+lis 23, 2025 8:08:16 ODP. parking.ParkingLot arrive
+INFO: Auto-7 has arrived at the parking lot.
+lis 23, 2025 8:08:17 ODP. parking.ParkingLot arrive
+INFO: Auto-8 has arrived at the parking lot.
+lis 23, 2025 8:08:17 ODP. parking.ParkingLot arrive
+INFO: Auto-9 has arrived at the parking lot.
+lis 23, 2025 8:08:17 ODP. parking.ParkingLot arrive
+INFO: Auto-10 has arrived at the parking lot.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot leave
+INFO: Auto-4 has left the parking lot.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot tryPark
+INFO: Auto-6 has parked.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot arrive
+INFO: Auto-11 has arrived at the parking lot.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot leave
+INFO: Auto-2 has left the parking lot.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot tryPark
+INFO: Auto-7 has parked.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot arrive
+INFO: Auto-12 has arrived at the parking lot.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot leave
+INFO: Auto-1 has left the parking lot.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot tryPark
+INFO: Auto-8 has parked.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot arrive
+INFO: Auto-13 has arrived at the parking lot.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot leave
+INFO: Auto-5 has left the parking lot.
+lis 23, 2025 8:08:18 ODP. parking.ParkingLot tryPark
+INFO: Auto-9 has parked.
+lis 23, 2025 8:08:19 ODP. parking.ParkingLot arrive
+INFO: Auto-14 has arrived at the parking lot.
+lis 23, 2025 8:08:19 ODP. parking.ParkingLot arrive
+INFO: Auto-15 has arrived at the parking lot.
+lis 23, 2025 8:08:19 ODP. parking.ParkingLot arrive
+INFO: Auto-16 has arrived at the parking lot.
+lis 23, 2025 8:08:19 ODP. parking.ParkingLot arrive
+INFO: Auto-17 has arrived at the parking lot.
+lis 23, 2025 8:08:20 ODP. parking.ParkingLot arrive
+INFO: Auto-18 has arrived at the parking lot.
+lis 23, 2025 8:08:20 ODP. parking.ParkingLot arrive
+INFO: Auto-19 has arrived at the parking lot.
+lis 23, 2025 8:08:20 ODP. parking.ParkingLot leave
+INFO: Auto-3 has left the parking lot.
+lis 23, 2025 8:08:20 ODP. parking.ParkingLot tryPark
+INFO: Auto-10 has parked.
+lis 23, 2025 8:08:20 ODP. parking.ParkingLot arrive
+INFO: Auto-20 has arrived at the parking lot.
+lis 23, 2025 8:08:21 ODP. parking.ParkingLot leave
+INFO: Auto-9 has left the parking lot.
+lis 23, 2025 8:08:21 ODP. parking.ParkingLot tryPark
+INFO: Auto-11 has parked.
+lis 23, 2025 8:08:21 ODP. parking.ParkingLot leave
+INFO: Auto-6 has left the parking lot.
+lis 23, 2025 8:08:21 ODP. parking.ParkingLot tryPark
+INFO: Auto-12 has parked.
+lis 23, 2025 8:08:22 ODP. parking.ParkingLot leave
+INFO: Auto-7 has left the parking lot.
+lis 23, 2025 8:08:22 ODP. parking.ParkingLot tryPark
+INFO: Auto-13 has parked.
+lis 23, 2025 8:08:22 ODP. parking.ParkingLot tryPark
+INFO: Auto-14 was rejected (waited too long).
+lis 23, 2025 8:08:22 ODP. parking.ParkingLot tryPark
+INFO: Auto-15 was rejected (waited too long).
+lis 23, 2025 8:08:23 ODP. parking.ParkingLot tryPark
+INFO: Auto-16 was rejected (waited too long).
+lis 23, 2025 8:08:23 ODP. parking.ParkingLot leave
+INFO: Auto-10 has left the parking lot.
+lis 23, 2025 8:08:23 ODP. parking.ParkingLot tryPark
+INFO: Auto-17 has parked.
+lis 23, 2025 8:08:23 ODP. parking.ParkingLot tryPark
+INFO: Auto-18 was rejected (waited too long).
+lis 23, 2025 8:08:23 ODP. parking.ParkingLot leave
+INFO: Auto-11 has left the parking lot.
+lis 23, 2025 8:08:23 ODP. parking.ParkingLot tryPark
+INFO: Auto-19 has parked.
+lis 23, 2025 8:08:23 ODP. parking.ParkingLot leave
+INFO: Auto-12 has left the parking lot.
+lis 23, 2025 8:08:23 ODP. parking.ParkingLot tryPark
+INFO: Auto-20 has parked.
+lis 23, 2025 8:08:24 ODP. parking.ParkingLot leave
+INFO: Auto-8 has left the parking lot.
+lis 23, 2025 8:08:25 ODP. parking.ParkingLot leave
+INFO: Auto-19 has left the parking lot.
+lis 23, 2025 8:08:26 ODP. parking.ParkingLot leave
+INFO: Auto-17 has left the parking lot.
+lis 23, 2025 8:08:27 ODP. parking.ParkingLot leave
+INFO: Auto-13 has left the parking lot.
+lis 23, 2025 8:08:29 ODP. parking.ParkingLot leave
+INFO: Auto-20 has left the parking lot.
+lis 23, 2025 8:08:29 ODP. parking.ParkingLot leave
 INFO: =============================
-       STATISTIKY PARKOVISTE
+       PARKING LOT STATS      
 =============================
-Celkem aut přijelo: 20
-Celkem aut zaparkovalo: 14
-Celkem aut odmítnuto: 6
-Průměrná doba parkování: 3639 ms
-Historie dob parkování (ms): [2734, 3402, 3820, 4463, 2822, 5878, 3789, 2587, 2778, 4028, 5372, 2641, 2994, 3651]
+Total cars arrived: 20
+Total cars parked: 16
+Total cars rejected: 4
+Average parking duration: 3425 ms
+Parking duration history (ms): [2064, 2729, 3333, 2502, 5049, 2311, 3112, 3943, 2620, 2720, 2670, 5561, 2036, 3559, 4962, 5641]
 =============================
 
-lis 23, 2025 6:44:07 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 6:44:07 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 6:44:07 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 6:44:07 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 6:44:08 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 6:44:08 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 6:44:08 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 6:44:08 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 6:44:08 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 6:44:08 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 6:44:09 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 6:44:09 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 6:44:09 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 6:44:09 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot leave
-INFO: Auto-2 odjelo.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot tryPark
-INFO: Auto-8 zaparkovalo.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot tryPark
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 6:44:10 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 6:44:11 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 6:44:11 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 6:44:11 ODP. parking.ParkingLot arrive
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 6:44:12 ODP. parking.ParkingLot arrive
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 6:44:12 ODP. parking.ParkingLot arrive
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 6:44:12 ODP. parking.ParkingLot arrive
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 6:44:12 ODP. parking.ParkingLot arrive
-INFO: Auto-19 přijelo do parkoviště.
-lis 23, 2025 6:44:13 ODP. parking.ParkingLot arrive
-INFO: Auto-20 přijelo do parkoviště.
-lis 23, 2025 6:44:13 ODP. parking.ParkingLot leave
-INFO: Auto-7 odjelo.
-lis 23, 2025 6:44:13 ODP. parking.ParkingLot tryPark
-INFO: Auto-10 zaparkovalo.
-lis 23, 2025 6:44:13 ODP. parking.ParkingLot leave
-INFO: Auto-9 odjelo.
-lis 23, 2025 6:44:13 ODP. parking.ParkingLot tryPark
-INFO: Auto-11 zaparkovalo.
-lis 23, 2025 6:44:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-12 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:44:14 ODP. parking.ParkingLot leave
-INFO: Auto-5 odjelo.
-lis 23, 2025 6:44:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-13 zaparkovalo.
-lis 23, 2025 6:44:14 ODP. parking.ParkingLot leave
-INFO: Auto-8 odjelo.
-lis 23, 2025 6:44:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-14 zaparkovalo.
-lis 23, 2025 6:44:15 ODP. parking.ParkingLot tryPark
-INFO: Auto-15 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:44:15 ODP. parking.ParkingLot tryPark
-INFO: Auto-16 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:44:15 ODP. parking.ParkingLot tryPark
-INFO: Auto-17 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:44:15 ODP. parking.ParkingLot leave
-INFO: Auto-6 odjelo.
-lis 23, 2025 6:44:15 ODP. parking.ParkingLot tryPark
-INFO: Auto-18 zaparkovalo.
-lis 23, 2025 6:44:16 ODP. parking.ParkingLot tryPark
-INFO: Auto-19 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:44:16 ODP. parking.ParkingLot tryPark
-INFO: Auto-20 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:44:16 ODP. parking.ParkingLot leave
-INFO: Auto-11 odjelo.
-lis 23, 2025 6:44:18 ODP. parking.ParkingLot leave
-INFO: Auto-10 odjelo.
-lis 23, 2025 6:44:18 ODP. parking.ParkingLot leave
-INFO: Auto-13 odjelo.
-lis 23, 2025 6:44:20 ODP. parking.ParkingLot leave
-INFO: Auto-14 odjelo.
-lis 23, 2025 6:44:20 ODP. parking.ParkingLot leave
-INFO: Auto-18 odjelo.
-lis 23, 2025 6:44:20 ODP. parking.ParkingLot leave
+lis 23, 2025 8:11:30 ODP. parking.ParkingLot arrive
+INFO: Car-1 has arrived at the parking lot.
+lis 23, 2025 8:11:31 ODP. parking.ParkingLot tryPark
+INFO: Car-1 has parked.
+lis 23, 2025 8:11:31 ODP. parking.ParkingLot arrive
+INFO: Car-2 has arrived at the parking lot.
+lis 23, 2025 8:11:31 ODP. parking.ParkingLot tryPark
+INFO: Car-2 has parked.
+lis 23, 2025 8:11:31 ODP. parking.ParkingLot arrive
+INFO: Car-3 has arrived at the parking lot.
+lis 23, 2025 8:11:31 ODP. parking.ParkingLot tryPark
+INFO: Car-3 has parked.
+lis 23, 2025 8:11:31 ODP. parking.ParkingLot arrive
+INFO: Car-4 has arrived at the parking lot.
+lis 23, 2025 8:11:31 ODP. parking.ParkingLot tryPark
+INFO: Car-4 has parked.
+lis 23, 2025 8:11:32 ODP. parking.ParkingLot arrive
+INFO: Car-5 has arrived at the parking lot.
+lis 23, 2025 8:11:32 ODP. parking.ParkingLot tryPark
+INFO: Car-5 has parked.
+lis 23, 2025 8:11:32 ODP. parking.ParkingLot arrive
+INFO: Car-6 has arrived at the parking lot.
+lis 23, 2025 8:11:32 ODP. parking.ParkingLot arrive
+INFO: Car-7 has arrived at the parking lot.
+lis 23, 2025 8:11:33 ODP. parking.ParkingLot arrive
+INFO: Car-8 has arrived at the parking lot.
+lis 23, 2025 8:11:33 ODP. parking.ParkingLot arrive
+INFO: Car-9 has arrived at the parking lot.
+lis 23, 2025 8:11:33 ODP. parking.ParkingLot arrive
+INFO: Car-10 has arrived at the parking lot.
+lis 23, 2025 8:11:33 ODP. parking.ParkingLot arrive
+INFO: Car-11 has arrived at the parking lot.
+lis 23, 2025 8:11:34 ODP. parking.ParkingLot arrive
+INFO: Car-12 has arrived at the parking lot.
+lis 23, 2025 8:11:34 ODP. parking.ParkingLot leave
+INFO: Car-2 has left the parking lot.
+lis 23, 2025 8:11:34 ODP. parking.ParkingLot tryPark
+INFO: Car-6 has parked.
+lis 23, 2025 8:11:34 ODP. parking.ParkingLot arrive
+INFO: Car-13 has arrived at the parking lot.
+lis 23, 2025 8:11:34 ODP. parking.ParkingLot arrive
+INFO: Car-14 has arrived at the parking lot.
+lis 23, 2025 8:11:35 ODP. parking.ParkingLot arrive
+INFO: Car-15 has arrived at the parking lot.
+lis 23, 2025 8:11:35 ODP. parking.ParkingLot leave
+INFO: Car-4 has left the parking lot.
+lis 23, 2025 8:11:35 ODP. parking.ParkingLot tryPark
+INFO: Car-7 has parked.
+lis 23, 2025 8:11:35 ODP. parking.ParkingLot arrive
+INFO: Car-16 has arrived at the parking lot.
+lis 23, 2025 8:11:35 ODP. parking.ParkingLot arrive
+INFO: Car-17 has arrived at the parking lot.
+lis 23, 2025 8:11:36 ODP. parking.ParkingLot arrive
+INFO: Car-18 has arrived at the parking lot.
+lis 23, 2025 8:11:36 ODP. parking.ParkingLot arrive
+INFO: Car-19 has arrived at the parking lot.
+lis 23, 2025 8:11:36 ODP. parking.ParkingLot tryPark
+INFO: Car-8 was rejected (waited too long).
+lis 23, 2025 8:11:36 ODP. parking.ParkingLot leave
+INFO: Car-3 has left the parking lot.
+lis 23, 2025 8:11:36 ODP. parking.ParkingLot tryPark
+INFO: Car-9 has parked.
+lis 23, 2025 8:11:36 ODP. parking.ParkingLot arrive
+INFO: Car-20 has arrived at the parking lot.
+lis 23, 2025 8:11:36 ODP. parking.ParkingLot leave
+INFO: Car-1 has left the parking lot.
+lis 23, 2025 8:11:36 ODP. parking.ParkingLot tryPark
+INFO: Car-10 has parked.
+lis 23, 2025 8:11:37 ODP. parking.ParkingLot tryPark
+INFO: Car-11 was rejected (waited too long).
+lis 23, 2025 8:11:37 ODP. parking.ParkingLot leave
+INFO: Car-5 has left the parking lot.
+lis 23, 2025 8:11:37 ODP. parking.ParkingLot tryPark
+INFO: Car-12 has parked.
+lis 23, 2025 8:11:38 ODP. parking.ParkingLot tryPark
+INFO: Car-13 was rejected (waited too long).
+lis 23, 2025 8:11:38 ODP. parking.ParkingLot tryPark
+INFO: Car-14 was rejected (waited too long).
+lis 23, 2025 8:11:38 ODP. parking.ParkingLot tryPark
+INFO: Car-15 was rejected (waited too long).
+lis 23, 2025 8:11:39 ODP. parking.ParkingLot tryPark
+INFO: Car-16 was rejected (waited too long).
+lis 23, 2025 8:11:39 ODP. parking.ParkingLot leave
+INFO: Car-10 has left the parking lot.
+lis 23, 2025 8:11:39 ODP. parking.ParkingLot tryPark
+INFO: Car-17 has parked.
+lis 23, 2025 8:11:39 ODP. parking.ParkingLot tryPark
+INFO: Car-18 was rejected (waited too long).
+lis 23, 2025 8:11:39 ODP. parking.ParkingLot leave
+INFO: Car-9 has left the parking lot.
+lis 23, 2025 8:11:39 ODP. parking.ParkingLot tryPark
+INFO: Car-19 has parked.
+lis 23, 2025 8:11:40 ODP. parking.ParkingLot tryPark
+INFO: Car-20 was rejected (waited too long).
+lis 23, 2025 8:11:40 ODP. parking.ParkingLot leave
+INFO: Car-7 has left the parking lot.
+lis 23, 2025 8:11:40 ODP. parking.ParkingLot leave
+INFO: Car-6 has left the parking lot.
+lis 23, 2025 8:11:41 ODP. parking.ParkingLot leave
+INFO: Car-12 has left the parking lot.
+lis 23, 2025 8:11:43 ODP. parking.ParkingLot leave
+INFO: Car-17 has left the parking lot.
+lis 23, 2025 8:11:45 ODP. parking.ParkingLot leave
+INFO: Car-19 has left the parking lot.
+lis 23, 2025 8:11:45 ODP. parking.ParkingLot leave
 INFO: =============================
-    STATISTIKY PARKOVISTE    
+       PARKING LOT STATS      
 =============================
-Celkem aut přijelo: 20
-Celkem aut zaparkovalo: 14
-Celkem aut odmítnuto: 6
-Průměrná doba parkování: 3850 ms
-Historie dob parkování (ms): [2510, 2895, 2531, 2287, 3114, 3269, 5867, 4269, 5605, 2764, 4977, 4118, 5194, 4504]
+Total cars arrived: 20
+Total cars parked: 12
+Total cars rejected: 8
+Average parking duration: 4374 ms
+Parking duration history (ms): [3053, 3494, 5019, 5873, 5574, 2347, 3230, 4909, 5971, 3610, 3887, 5532]
 =============================
 
-lis 23, 2025 6:50:12 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 6:50:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 6:50:12 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 6:50:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 6:50:12 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 6:50:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 6:50:12 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 6:50:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 6:50:13 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 6:50:13 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 6:50:13 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 6:50:13 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 6:50:14 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 6:50:14 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 6:50:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 6:50:14 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 6:50:14 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 6:50:15 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 6:50:15 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 6:50:15 ODP. parking.ParkingLot leave
-INFO: Auto-5 odjelo.
-lis 23, 2025 6:50:15 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 6:50:15 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 6:50:15 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 6:50:15 ODP. parking.ParkingLot tryPark
-INFO: Auto-8 zaparkovalo.
-lis 23, 2025 6:50:15 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 6:50:16 ODP. parking.ParkingLot arrive
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 6:50:16 ODP. parking.ParkingLot arrive
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 6:50:16 ODP. parking.ParkingLot arrive
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 6:50:17 ODP. parking.ParkingLot arrive
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 6:50:17 ODP. parking.ParkingLot leave
-INFO: Auto-2 odjelo.
-lis 23, 2025 6:50:17 ODP. parking.ParkingLot tryPark
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 6:50:17 ODP. parking.ParkingLot arrive
-INFO: Auto-19 přijelo do parkoviště.
-lis 23, 2025 6:50:17 ODP. parking.ParkingLot arrive
-INFO: Auto-20 přijelo do parkoviště.
-lis 23, 2025 6:50:17 ODP. parking.ParkingLot leave
-INFO: Auto-6 odjelo.
-lis 23, 2025 6:50:17 ODP. parking.ParkingLot tryPark
-INFO: Auto-10 zaparkovalo.
-lis 23, 2025 6:50:18 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 6:50:18 ODP. parking.ParkingLot tryPark
-INFO: Auto-11 zaparkovalo.
-lis 23, 2025 6:50:18 ODP. parking.ParkingLot tryPark
-INFO: Auto-12 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:50:19 ODP. parking.ParkingLot tryPark
-INFO: Auto-13 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:50:19 ODP. parking.ParkingLot tryPark
-INFO: Auto-14 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:50:19 ODP. parking.ParkingLot tryPark
-INFO: Auto-15 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:50:20 ODP. parking.ParkingLot leave
-INFO: Auto-8 odjelo.
-lis 23, 2025 6:50:20 ODP. parking.ParkingLot tryPark
-INFO: Auto-16 zaparkovalo.
-lis 23, 2025 6:50:20 ODP. parking.ParkingLot leave
-INFO: Auto-10 odjelo.
-lis 23, 2025 6:50:20 ODP. parking.ParkingLot tryPark
-INFO: Auto-17 zaparkovalo.
-lis 23, 2025 6:50:20 ODP. parking.ParkingLot leave
-INFO: Auto-7 odjelo.
-lis 23, 2025 6:50:20 ODP. parking.ParkingLot tryPark
-INFO: Auto-18 zaparkovalo.
-lis 23, 2025 6:50:20 ODP. parking.ParkingLot leave
-INFO: Auto-9 odjelo.
-lis 23, 2025 6:50:20 ODP. parking.ParkingLot tryPark
-INFO: Auto-19 zaparkovalo.
-lis 23, 2025 6:50:21 ODP. parking.ParkingLot tryPark
-INFO: Auto-20 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:50:22 ODP. parking.ParkingLot leave
-INFO: Auto-11 odjelo.
-lis 23, 2025 6:50:22 ODP. parking.ParkingLot leave
-INFO: Auto-18 odjelo.
-lis 23, 2025 6:50:24 ODP. parking.ParkingLot leave
-INFO: Auto-17 odjelo.
-lis 23, 2025 6:50:25 ODP. parking.ParkingLot leave
-INFO: Auto-19 odjelo.
-lis 23, 2025 6:50:25 ODP. parking.ParkingLot leave
-INFO: Auto-16 odjelo.
-lis 23, 2025 6:50:25 ODP. parking.ParkingLot leave
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot arrive
+INFO: Auto1 has arrived at the parking lot.
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot tryPark
+INFO: Auto1 has parked.
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot leave
+INFO: Auto1 has left the parking lot.
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot leave
 INFO: =============================
-       STATISTIKY PARKOVISTE
+       PARKING LOT STATS      
 =============================
-Celkem aut přijelo: 20
-Celkem aut zaparkovalo: 15
-Celkem aut odmítnuto: 5
-Průměrná doba parkování: 3826 ms
-Historie dob parkování (ms): [2145, 2199, 2905, 4852, 3764, 5383, 4190, 2088, 4750, 3445, 4054, 2561, 4707, 4728, 5627]
+Total cars arrived: 1
+Total cars parked: 1
+Total cars rejected: 0
+Average parking duration: 0 ms
+Parking duration history (ms): [0]
 =============================
 
-lis 23, 2025 6:54:55 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 6:54:55 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 6:54:55 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 6:54:55 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 6:54:55 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 6:54:55 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 6:54:56 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 6:54:56 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 6:54:56 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 6:54:56 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 6:54:56 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 6:54:57 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 6:54:57 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 6:54:57 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 6:54:57 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 6:54:58 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 6:54:58 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 6:54:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 6:54:58 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 6:54:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 6:54:58 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 6:54:58 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 6:54:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-8 zaparkovalo.
-lis 23, 2025 6:54:58 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 6:54:59 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 6:54:59 ODP. parking.ParkingLot leave
-INFO: Auto-2 odjelo.
-lis 23, 2025 6:54:59 ODP. parking.ParkingLot tryPark
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 6:54:59 ODP. parking.ParkingLot arrive
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 6:54:59 ODP. parking.ParkingLot arrive
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 6:55:00 ODP. parking.ParkingLot arrive
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 6:55:00 ODP. parking.ParkingLot arrive
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 6:55:00 ODP. parking.ParkingLot leave
-INFO: Auto-5 odjelo.
-lis 23, 2025 6:55:00 ODP. parking.ParkingLot tryPark
-INFO: Auto-10 zaparkovalo.
-lis 23, 2025 6:55:00 ODP. parking.ParkingLot arrive
-INFO: Auto-19 přijelo do parkoviště.
-lis 23, 2025 6:55:00 ODP. parking.ParkingLot arrive
-INFO: Auto-20 přijelo do parkoviště.
-lis 23, 2025 6:55:01 ODP. parking.ParkingLot tryPark
-INFO: Auto-11 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:02 ODP. parking.ParkingLot tryPark
-INFO: Auto-12 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:02 ODP. parking.ParkingLot tryPark
-INFO: Auto-13 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:02 ODP. parking.ParkingLot leave
-INFO: Auto-7 odjelo.
-lis 23, 2025 6:55:02 ODP. parking.ParkingLot tryPark
-INFO: Auto-14 zaparkovalo.
-lis 23, 2025 6:55:02 ODP. parking.ParkingLot tryPark
-INFO: Auto-15 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:03 ODP. parking.ParkingLot tryPark
-INFO: Auto-16 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:03 ODP. parking.ParkingLot tryPark
-INFO: Auto-17 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:03 ODP. parking.ParkingLot tryPark
-INFO: Auto-18 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:04 ODP. parking.ParkingLot tryPark
-INFO: Auto-19 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:04 ODP. parking.ParkingLot leave
-INFO: Auto-9 odjelo.
-lis 23, 2025 6:55:04 ODP. parking.ParkingLot tryPark
-INFO: Auto-20 zaparkovalo.
-lis 23, 2025 6:55:04 ODP. parking.ParkingLot leave
-INFO: Auto-8 odjelo.
-lis 23, 2025 6:55:04 ODP. parking.ParkingLot leave
-INFO: Auto-6 odjelo.
-lis 23, 2025 6:55:05 ODP. parking.ParkingLot leave
-INFO: Auto-10 odjelo.
-lis 23, 2025 6:55:06 ODP. parking.ParkingLot leave
-INFO: Auto-14 odjelo.
-lis 23, 2025 6:55:07 ODP. parking.ParkingLot leave
-INFO: Auto-20 odjelo.
-lis 23, 2025 6:55:07 ODP. parking.ParkingLot leave
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot arrive
+INFO: Auto1 has arrived at the parking lot.
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot arrive
+INFO: Auto1 has arrived at the parking lot.
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot arrive
+INFO: Auto2 has arrived at the parking lot.
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot arrive
+INFO: Auto3 has arrived at the parking lot.
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot tryPark
+INFO: Auto1 has parked.
+lis 23, 2025 8:15:43 ODP. parking.ParkingLot tryPark
+INFO: Auto2 has parked.
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot tryPark
+INFO: Auto3 was rejected (waited too long).
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot arrive
+INFO: Auto1 has arrived at the parking lot.
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot tryPark
+INFO: Auto1 has parked.
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot arrive
+INFO: Auto1 has arrived at the parking lot.
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot arrive
+INFO: Auto2 has arrived at the parking lot.
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot tryPark
+INFO: Auto1 has parked.
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot tryPark
+INFO: Auto2 has parked.
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot leave
+INFO: Auto1 has left the parking lot.
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot leave
+INFO: Auto2 has left the parking lot.
+lis 23, 2025 8:15:44 ODP. parking.ParkingLot leave
 INFO: =============================
-    STATISTIKY PARKOVISTE    
+       PARKING LOT STATS      
 =============================
-Celkem aut přijelo: 20
-Celkem aut zaparkovalo: 12
-Celkem aut odmítnuto: 8
-Průměrná doba parkování: 4140 ms
-Historie dob parkování (ms): [3190, 2360, 2984, 3667, 4080, 4092, 5173, 5604, 5995, 5176, 4127, 3243]
-=============================
-
-lis 23, 2025 6:55:37 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 6:55:37 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 6:55:38 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 6:55:38 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 6:55:38 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 6:55:38 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 6:55:38 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 6:55:38 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 6:55:38 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 6:55:38 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 6:55:39 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 6:55:39 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 6:55:39 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 6:55:40 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 6:55:40 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 6:55:40 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 6:55:41 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 6:55:41 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 6:55:41 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 6:55:41 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 6:55:41 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 6:55:41 ODP. parking.ParkingLot arrive
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 6:55:42 ODP. parking.ParkingLot arrive
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 6:55:42 ODP. parking.ParkingLot arrive
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 6:55:42 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 6:55:42 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 6:55:42 ODP. parking.ParkingLot arrive
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 6:55:43 ODP. parking.ParkingLot arrive
-INFO: Auto-19 přijelo do parkoviště.
-lis 23, 2025 6:55:43 ODP. parking.ParkingLot tryPark
-INFO: Auto-8 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:43 ODP. parking.ParkingLot arrive
-INFO: Auto-20 přijelo do parkoviště.
-lis 23, 2025 6:55:43 ODP. parking.ParkingLot leave
-INFO: Auto-2 odjelo.
-lis 23, 2025 6:55:43 ODP. parking.ParkingLot tryPark
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 6:55:43 ODP. parking.ParkingLot tryPark
-INFO: Auto-10 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:43 ODP. parking.ParkingLot leave
-INFO: Auto-6 odjelo.
-lis 23, 2025 6:55:43 ODP. parking.ParkingLot tryPark
-INFO: Auto-11 zaparkovalo.
-lis 23, 2025 6:55:44 ODP. parking.ParkingLot leave
-INFO: Auto-5 odjelo.
-lis 23, 2025 6:55:44 ODP. parking.ParkingLot tryPark
-INFO: Auto-12 zaparkovalo.
-lis 23, 2025 6:55:44 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 6:55:44 ODP. parking.ParkingLot tryPark
-INFO: Auto-13 zaparkovalo.
-lis 23, 2025 6:55:45 ODP. parking.ParkingLot tryPark
-INFO: Auto-14 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:45 ODP. parking.ParkingLot tryPark
-INFO: Auto-15 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:45 ODP. parking.ParkingLot tryPark
-INFO: Auto-16 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:46 ODP. parking.ParkingLot tryPark
-INFO: Auto-17 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:46 ODP. parking.ParkingLot leave
-INFO: Auto-9 odjelo.
-lis 23, 2025 6:55:46 ODP. parking.ParkingLot tryPark
-INFO: Auto-18 zaparkovalo.
-lis 23, 2025 6:55:46 ODP. parking.ParkingLot leave
-INFO: Auto-7 odjelo.
-lis 23, 2025 6:55:46 ODP. parking.ParkingLot tryPark
-INFO: Auto-19 zaparkovalo.
-lis 23, 2025 6:55:46 ODP. parking.ParkingLot tryPark
-INFO: Auto-20 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 6:55:47 ODP. parking.ParkingLot leave
-INFO: Auto-13 odjelo.
-lis 23, 2025 6:55:47 ODP. parking.ParkingLot leave
-INFO: Auto-11 odjelo.
-lis 23, 2025 6:55:48 ODP. parking.ParkingLot leave
-INFO: Auto-12 odjelo.
-lis 23, 2025 6:55:49 ODP. parking.ParkingLot leave
-INFO: Auto-19 odjelo.
-lis 23, 2025 6:55:50 ODP. parking.ParkingLot leave
-INFO: Auto-18 odjelo.
-lis 23, 2025 6:55:50 ODP. parking.ParkingLot leave
-INFO: =============================
-    STATISTIKY PARKOVISTE    
-=============================
-Celkem aut přijelo: 20
-Celkem aut zaparkovalo: 13
-Celkem aut odmítnuto: 7
-Průměrná doba parkování: 3852 ms
-Historie dob parkování (ms): [3910, 4378, 5511, 2307, 5223, 5817, 2547, 3574, 2700, 3299, 3982, 2882, 3956]
-=============================
-
-lis 23, 2025 7:04:53 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 7:04:53 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 7:04:53 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 7:04:53 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 7:04:53 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 7:04:53 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 7:04:53 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 7:04:53 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 7:04:54 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 7:04:54 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 7:04:54 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 7:04:54 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 7:04:55 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 7:04:55 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 7:04:55 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 7:04:56 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 7:04:56 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 7:04:56 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 7:04:56 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 7:04:57 ODP. parking.ParkingLot leave
-INFO: Auto-5 odjelo.
-lis 23, 2025 7:04:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 7:04:57 ODP. parking.ParkingLot arrive
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 7:04:57 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 7:04:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 7:04:57 ODP. parking.ParkingLot arrive
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 7:04:57 ODP. parking.ParkingLot leave
-INFO: Auto-2 odjelo.
-lis 23, 2025 7:04:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-8 zaparkovalo.
-lis 23, 2025 7:04:57 ODP. parking.ParkingLot arrive
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 7:04:58 ODP. parking.ParkingLot arrive
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 7:04:58 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 7:04:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 7:04:58 ODP. parking.ParkingLot arrive
-INFO: Auto-19 přijelo do parkoviště.
-lis 23, 2025 7:04:58 ODP. parking.ParkingLot arrive
-INFO: Auto-20 přijelo do parkoviště.
-lis 23, 2025 7:04:58 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 7:04:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-10 zaparkovalo.
-lis 23, 2025 7:04:59 ODP. parking.ParkingLot tryPark
-INFO: Auto-11 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:04:59 ODP. parking.ParkingLot leave
-INFO: Auto-6 odjelo.
-lis 23, 2025 7:04:59 ODP. parking.ParkingLot tryPark
-INFO: Auto-12 zaparkovalo.
-lis 23, 2025 7:05:00 ODP. parking.ParkingLot tryPark
-INFO: Auto-13 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:05:00 ODP. parking.ParkingLot tryPark
-INFO: Auto-14 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:05:00 ODP. parking.ParkingLot leave
-INFO: Auto-8 odjelo.
-lis 23, 2025 7:05:00 ODP. parking.ParkingLot tryPark
-INFO: Auto-15 zaparkovalo.
-lis 23, 2025 7:05:01 ODP. parking.ParkingLot tryPark
-INFO: Auto-16 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:05:01 ODP. parking.ParkingLot tryPark
-INFO: Auto-17 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:05:01 ODP. parking.ParkingLot tryPark
-INFO: Auto-18 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:05:01 ODP. parking.ParkingLot leave
-INFO: Auto-9 odjelo.
-lis 23, 2025 7:05:01 ODP. parking.ParkingLot tryPark
-INFO: Auto-19 zaparkovalo.
-lis 23, 2025 7:05:02 ODP. parking.ParkingLot tryPark
-INFO: Auto-20 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:05:02 ODP. parking.ParkingLot leave
-INFO: Auto-7 odjelo.
-lis 23, 2025 7:05:02 ODP. parking.ParkingLot leave
-INFO: Auto-12 odjelo.
-lis 23, 2025 7:05:03 ODP. parking.ParkingLot leave
-INFO: Auto-10 odjelo.
-lis 23, 2025 7:05:04 ODP. parking.ParkingLot leave
-INFO: Auto-15 odjelo.
-lis 23, 2025 7:05:06 ODP. parking.ParkingLot leave
-INFO: Auto-19 odjelo.
-lis 23, 2025 7:05:06 ODP. parking.ParkingLot leave
-INFO: =============================
-    STATISTIKY PARKOVISTE    
-=============================
-Celkem aut přijelo: 20
-Celkem aut zaparkovalo: 13
-Celkem aut odmítnuto: 7
-Průměrná doba parkování: 3994 ms
-Historie dob parkování (ms): [2903, 4343, 4438, 4392, 5212, 2602, 2717, 3355, 5415, 3079, 4774, 3932, 4770]
-=============================
-
-lis 23, 2025 7:06:38 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 7:06:38 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 7:06:38 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 7:06:38 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 7:06:39 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 7:06:39 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 7:06:39 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 7:06:39 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 7:06:39 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 7:06:39 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 7:06:40 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 7:06:40 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 7:06:40 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 7:06:41 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 7:06:41 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 7:06:41 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 7:06:41 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 7:06:41 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 7:06:41 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 7:06:41 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 7:06:41 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 7:15:10 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 7:15:10 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 7:15:11 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 7:15:11 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 7:15:11 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 7:15:11 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 7:15:11 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 7:15:11 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 7:15:12 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 7:15:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 7:15:12 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 7:15:12 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 7:15:13 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 7:15:13 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 7:15:13 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 7:15:13 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 7:15:14 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 7:15:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 7:15:14 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 7:15:14 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 7:15:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 7:15:14 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 7:15:14 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 7:15:50 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 7:15:50 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 7:15:50 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 7:15:50 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 7:15:51 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 7:15:51 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 7:15:51 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 7:15:51 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 7:15:51 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 7:15:51 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 7:15:51 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 7:15:52 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 7:15:52 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 7:15:52 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 7:15:53 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 7:15:53 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 7:15:53 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot leave
-INFO: Auto-5 odjelo.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot arrive
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot arrive
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 7:15:54 ODP. parking.ParkingLot tryPark
-INFO: Auto-8 zaparkovalo.
-lis 23, 2025 7:15:55 ODP. parking.ParkingLot arrive
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 7:15:55 ODP. parking.ParkingLot leave
-INFO: Auto-2 odjelo.
-lis 23, 2025 7:15:55 ODP. parking.ParkingLot tryPark
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 7:15:55 ODP. parking.ParkingLot arrive
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 7:15:55 ODP. parking.ParkingLot arrive
-INFO: Auto-19 přijelo do parkoviště.
-lis 23, 2025 7:15:56 ODP. parking.ParkingLot arrive
-INFO: Auto-20 přijelo do parkoviště.
-lis 23, 2025 7:15:56 ODP. parking.ParkingLot tryPark
-INFO: Auto-10 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:15:56 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 7:15:56 ODP. parking.ParkingLot tryPark
-INFO: Auto-11 zaparkovalo.
-lis 23, 2025 7:15:57 ODP. parking.ParkingLot leave
-INFO: Auto-7 odjelo.
-lis 23, 2025 7:15:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-12 zaparkovalo.
-lis 23, 2025 7:15:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-13 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:15:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-14 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:15:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-15 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:15:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-16 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:15:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-17 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:15:59 ODP. parking.ParkingLot tryPark
-INFO: Auto-18 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:15:59 ODP. parking.ParkingLot leave
-INFO: Auto-12 odjelo.
-lis 23, 2025 7:15:59 ODP. parking.ParkingLot tryPark
-INFO: Auto-19 zaparkovalo.
-lis 23, 2025 7:15:59 ODP. parking.ParkingLot tryPark
-INFO: Auto-20 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:15:59 ODP. parking.ParkingLot leave
-INFO: Auto-8 odjelo.
-lis 23, 2025 7:15:59 ODP. parking.ParkingLot leave
-INFO: Auto-6 odjelo.
-lis 23, 2025 7:16:00 ODP. parking.ParkingLot leave
-INFO: Auto-9 odjelo.
-lis 23, 2025 7:16:01 ODP. parking.ParkingLot leave
-INFO: Auto-11 odjelo.
-lis 23, 2025 7:16:02 ODP. parking.ParkingLot leave
-INFO: Auto-19 odjelo.
-lis 23, 2025 7:16:02 ODP. parking.ParkingLot leave
-INFO: =============================
-    STATISTIKY PARKOVISTE    
-=============================
-Celkem aut přijelo: 20
-Celkem aut zaparkovalo: 12
-Celkem aut odmítnuto: 8
-Průměrná doba parkování: 4055 ms
-Historie dob parkování (ms): [2924, 4165, 3631, 4593, 5805, 2509, 2015, 4796, 5355, 5277, 4309, 3287]
-=============================
-
-lis 23, 2025 7:17:57 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 7:17:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 7:17:57 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 7:17:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 7:17:58 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 7:17:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 7:17:58 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 7:17:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 7:17:58 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 7:17:58 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 7:17:59 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 7:17:59 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 7:17:59 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 7:17:59 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 7:17:59 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 7:18:00 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 7:18:00 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 7:18:00 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 7:18:00 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot leave
-INFO: Auto-2 odjelo.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot leave
-INFO: Auto-5 odjelo.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot tryPark
-INFO: Auto-8 zaparkovalo.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot tryPark
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot arrive
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 7:18:01 ODP. parking.ParkingLot tryPark
-INFO: Auto-10 zaparkovalo.
-lis 23, 2025 7:18:02 ODP. parking.ParkingLot arrive
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 7:18:02 ODP. parking.ParkingLot arrive
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 7:18:02 ODP. parking.ParkingLot arrive
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 7:18:40 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 7:18:40 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 7:18:41 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 7:18:41 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 7:18:41 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 7:18:41 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 7:18:41 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 7:18:41 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 7:18:42 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 7:18:42 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 7:18:42 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 7:19:56 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 7:19:56 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 7:19:56 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 7:19:56 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 7:19:56 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 7:19:56 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 7:19:57 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 7:19:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 7:19:57 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 7:19:57 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 7:19:57 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 7:19:58 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 7:19:58 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 7:40:39 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:40:39 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:40:39 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:40:39 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:40:39 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:41:26 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:41:26 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:41:26 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:41:26 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:41:26 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:43:49 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:43:50 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:43:50 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:43:50 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:43:50 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:44:00 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:44:00 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:44:00 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:44:00 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:44:00 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:44:05 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 7:44:05 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 7:44:05 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 7:44:05 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 7:44:05 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 7:44:05 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 7:44:06 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 7:44:06 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 7:44:06 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 7:44:06 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 7:44:06 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 7:44:07 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 7:44:07 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 7:44:07 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 7:44:08 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 7:44:08 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 7:44:08 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 7:44:08 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 7:44:08 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 7:44:08 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 7:44:08 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 7:44:08 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 7:44:09 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 7:44:09 ODP. parking.ParkingLot arrive
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 7:44:09 ODP. parking.ParkingLot arrive
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 7:44:10 ODP. parking.ParkingLot arrive
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 7:44:10 ODP. parking.ParkingLot leave
-INFO: Auto-2 odjelo.
-lis 23, 2025 7:44:10 ODP. parking.ParkingLot tryPark
-INFO: Auto-8 zaparkovalo.
-lis 23, 2025 7:44:10 ODP. parking.ParkingLot arrive
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 7:44:10 ODP. parking.ParkingLot arrive
-INFO: Auto-19 přijelo do parkoviště.
-lis 23, 2025 7:44:11 ODP. parking.ParkingLot arrive
-INFO: Auto-20 přijelo do parkoviště.
-lis 23, 2025 7:44:11 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 7:44:11 ODP. parking.ParkingLot tryPark
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 7:44:11 ODP. parking.ParkingLot leave
-INFO: Auto-5 odjelo.
-lis 23, 2025 7:44:11 ODP. parking.ParkingLot tryPark
-INFO: Auto-10 zaparkovalo.
-lis 23, 2025 7:44:11 ODP. parking.ParkingLot tryPark
-INFO: Auto-11 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:44:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-12 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:44:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-13 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:44:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-14 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:44:13 ODP. parking.ParkingLot tryPark
-INFO: Auto-15 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:44:13 ODP. parking.ParkingLot leave
-INFO: Auto-8 odjelo.
-lis 23, 2025 7:44:13 ODP. parking.ParkingLot tryPark
-INFO: Auto-16 zaparkovalo.
-lis 23, 2025 7:44:13 ODP. parking.ParkingLot leave
-INFO: Auto-6 odjelo.
-lis 23, 2025 7:44:13 ODP. parking.ParkingLot tryPark
-INFO: Auto-17 zaparkovalo.
-lis 23, 2025 7:44:13 ODP. parking.ParkingLot leave
-INFO: Auto-7 odjelo.
-lis 23, 2025 7:44:13 ODP. parking.ParkingLot tryPark
-INFO: Auto-18 zaparkovalo.
-lis 23, 2025 7:44:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-19 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:44:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-20 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:44:15 ODP. parking.ParkingLot leave
-INFO: Auto-9 odjelo.
-lis 23, 2025 7:44:16 ODP. parking.ParkingLot leave
-INFO: Auto-18 odjelo.
-lis 23, 2025 7:44:17 ODP. parking.ParkingLot leave
-INFO: Auto-10 odjelo.
-lis 23, 2025 7:44:17 ODP. parking.ParkingLot leave
-INFO: Auto-16 odjelo.
-lis 23, 2025 7:44:19 ODP. parking.ParkingLot leave
-INFO: Auto-17 odjelo.
-lis 23, 2025 7:44:19 ODP. parking.ParkingLot leave
-INFO: =============================
-    STATISTIKY PARKOVISTE    
-=============================
-Celkem aut přijelo: 20
-Celkem aut zaparkovalo: 13
-Celkem aut odmítnuto: 7
-Průměrná doba parkování: 4382 ms
-Historie dob parkování (ms): [3380, 2613, 4768, 5275, 4707, 2693, 4801, 5001, 4332, 3019, 5896, 4589, 5896]
-=============================
-
-lis 23, 2025 7:45:03 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:45:03 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:45:03 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:45:03 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:45:03 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:45:07 ODP. parking.ParkingLot arrive
-INFO: Auto-1 přijelo do parkoviště.
-lis 23, 2025 7:45:07 ODP. parking.ParkingLot tryPark
-INFO: Auto-1 zaparkovalo.
-lis 23, 2025 7:45:07 ODP. parking.ParkingLot arrive
-INFO: Auto-2 přijelo do parkoviště.
-lis 23, 2025 7:45:07 ODP. parking.ParkingLot tryPark
-INFO: Auto-2 zaparkovalo.
-lis 23, 2025 7:45:08 ODP. parking.ParkingLot arrive
-INFO: Auto-3 přijelo do parkoviště.
-lis 23, 2025 7:45:08 ODP. parking.ParkingLot tryPark
-INFO: Auto-3 zaparkovalo.
-lis 23, 2025 7:45:08 ODP. parking.ParkingLot arrive
-INFO: Auto-4 přijelo do parkoviště.
-lis 23, 2025 7:45:08 ODP. parking.ParkingLot tryPark
-INFO: Auto-4 zaparkovalo.
-lis 23, 2025 7:45:08 ODP. parking.ParkingLot arrive
-INFO: Auto-5 přijelo do parkoviště.
-lis 23, 2025 7:45:08 ODP. parking.ParkingLot tryPark
-INFO: Auto-5 zaparkovalo.
-lis 23, 2025 7:45:08 ODP. parking.ParkingLot arrive
-INFO: Auto-6 přijelo do parkoviště.
-lis 23, 2025 7:45:09 ODP. parking.ParkingLot arrive
-INFO: Auto-7 přijelo do parkoviště.
-lis 23, 2025 7:45:09 ODP. parking.ParkingLot arrive
-INFO: Auto-8 přijelo do parkoviště.
-lis 23, 2025 7:45:09 ODP. parking.ParkingLot arrive
-INFO: Auto-9 přijelo do parkoviště.
-lis 23, 2025 7:45:10 ODP. parking.ParkingLot arrive
-INFO: Auto-10 přijelo do parkoviště.
-lis 23, 2025 7:45:10 ODP. parking.ParkingLot arrive
-INFO: Auto-11 přijelo do parkoviště.
-lis 23, 2025 7:45:10 ODP. parking.ParkingLot arrive
-INFO: Auto-12 přijelo do parkoviště.
-lis 23, 2025 7:45:11 ODP. parking.ParkingLot leave
-INFO: Auto-4 odjelo.
-lis 23, 2025 7:45:11 ODP. parking.ParkingLot tryPark
-INFO: Auto-6 zaparkovalo.
-lis 23, 2025 7:45:11 ODP. parking.ParkingLot arrive
-INFO: Auto-13 přijelo do parkoviště.
-lis 23, 2025 7:45:11 ODP. parking.ParkingLot arrive
-INFO: Auto-14 přijelo do parkoviště.
-lis 23, 2025 7:45:11 ODP. parking.ParkingLot leave
-INFO: Auto-2 odjelo.
-lis 23, 2025 7:45:11 ODP. parking.ParkingLot tryPark
-INFO: Auto-7 zaparkovalo.
-lis 23, 2025 7:45:11 ODP. parking.ParkingLot leave
-INFO: Auto-5 odjelo.
-lis 23, 2025 7:45:11 ODP. parking.ParkingLot tryPark
-INFO: Auto-8 zaparkovalo.
-lis 23, 2025 7:45:11 ODP. parking.ParkingLot arrive
-INFO: Auto-15 přijelo do parkoviště.
-lis 23, 2025 7:45:12 ODP. parking.ParkingLot arrive
-INFO: Auto-16 přijelo do parkoviště.
-lis 23, 2025 7:45:12 ODP. parking.ParkingLot leave
-INFO: Auto-3 odjelo.
-lis 23, 2025 7:45:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-9 zaparkovalo.
-lis 23, 2025 7:45:12 ODP. parking.ParkingLot arrive
-INFO: Auto-17 přijelo do parkoviště.
-lis 23, 2025 7:45:12 ODP. parking.ParkingLot leave
-INFO: Auto-1 odjelo.
-lis 23, 2025 7:45:12 ODP. parking.ParkingLot tryPark
-INFO: Auto-10 zaparkovalo.
-lis 23, 2025 7:45:12 ODP. parking.ParkingLot arrive
-INFO: Auto-18 přijelo do parkoviště.
-lis 23, 2025 7:45:12 ODP. parking.ParkingLot arrive
-INFO: Auto-19 přijelo do parkoviště.
-lis 23, 2025 7:45:13 ODP. parking.ParkingLot arrive
-INFO: Auto-20 přijelo do parkoviště.
-lis 23, 2025 7:45:13 ODP. parking.ParkingLot leave
-INFO: Auto-6 odjelo.
-lis 23, 2025 7:45:13 ODP. parking.ParkingLot tryPark
-INFO: Auto-11 zaparkovalo.
-lis 23, 2025 7:45:14 ODP. parking.ParkingLot leave
-INFO: Auto-7 odjelo.
-lis 23, 2025 7:45:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-12 zaparkovalo.
-lis 23, 2025 7:45:14 ODP. parking.ParkingLot leave
-INFO: Auto-8 odjelo.
-lis 23, 2025 7:45:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-13 zaparkovalo.
-lis 23, 2025 7:45:14 ODP. parking.ParkingLot tryPark
-INFO: Auto-14 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:45:15 ODP. parking.ParkingLot tryPark
-INFO: Auto-15 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:45:15 ODP. parking.ParkingLot tryPark
-INFO: Auto-16 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:45:15 ODP. parking.ParkingLot leave
-INFO: Auto-10 odjelo.
-lis 23, 2025 7:45:15 ODP. parking.ParkingLot tryPark
-INFO: Auto-17 zaparkovalo.
-lis 23, 2025 7:45:16 ODP. parking.ParkingLot tryPark
-INFO: Auto-18 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:45:16 ODP. parking.ParkingLot leave
-INFO: Auto-9 odjelo.
-lis 23, 2025 7:45:16 ODP. parking.ParkingLot tryPark
-INFO: Auto-19 zaparkovalo.
-lis 23, 2025 7:45:16 ODP. parking.ParkingLot tryPark
-INFO: Auto-20 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:45:17 ODP. parking.ParkingLot leave
-INFO: Auto-12 odjelo.
-lis 23, 2025 7:45:18 ODP. parking.ParkingLot leave
-INFO: Auto-13 odjelo.
-lis 23, 2025 7:45:19 ODP. parking.ParkingLot leave
-INFO: Auto-11 odjelo.
-lis 23, 2025 7:45:20 ODP. parking.ParkingLot leave
-INFO: Auto-17 odjelo.
-lis 23, 2025 7:45:20 ODP. parking.ParkingLot leave
-INFO: Auto-19 odjelo.
-lis 23, 2025 7:45:20 ODP. parking.ParkingLot leave
-INFO: =============================
-    STATISTIKY PARKOVISTE    
-=============================
-Celkem aut přijelo: 20
-Celkem aut zaparkovalo: 15
-Celkem aut odmítnuto: 5
-Průměrná doba parkování: 3696 ms
-Historie dob parkování (ms): [2708, 3915, 3019, 4140, 5011, 2793, 2402, 2411, 3160, 3958, 2929, 3902, 5997, 4429, 4671]
-=============================
-
-lis 23, 2025 7:46:25 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:20 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot tryPark
-INFO: Car1 zaparkovalo.
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot leave
-INFO: Car1 odjelo.
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot leave
-INFO: =============================
-    STATISTIKY PARKOVISTE    
-=============================
-Celkem aut přijelo: 1
-Celkem aut zaparkovalo: 1
-Celkem aut odmítnuto: 0
-Průměrná doba parkování: 0 ms
-Historie dob parkování (ms): [0]
-=============================
-
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot arrive
-INFO: Car2 přijelo do parkoviště.
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot arrive
-INFO: Car3 přijelo do parkoviště.
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot tryPark
-INFO: Car1 zaparkovalo.
-lis 23, 2025 7:48:26 ODP. parking.ParkingLot tryPark
-INFO: Car2 zaparkovalo.
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot tryPark
-INFO: Car3 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot tryPark
-INFO: Car1 zaparkovalo.
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot arrive
-INFO: Car2 přijelo do parkoviště.
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot tryPark
-INFO: Car1 zaparkovalo.
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot tryPark
-INFO: Car2 zaparkovalo.
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot leave
-INFO: Car1 odjelo.
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot leave
-INFO: Car2 odjelo.
-lis 23, 2025 7:48:27 ODP. parking.ParkingLot leave
-INFO: =============================
-    STATISTIKY PARKOVISTE    
-=============================
-Celkem aut přijelo: 2
-Celkem aut zaparkovalo: 2
-Celkem aut odmítnuto: 0
-Průměrná doba parkování: 0 ms
-Historie dob parkování (ms): [0, 0]
-=============================
-
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot tryPark
-INFO: Car1 zaparkovalo.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot leave
-INFO: Car1 odjelo.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot leave
-INFO: =============================
-    STATISTIKY PARKOVISTE    
-=============================
-Celkem aut přijelo: 1
-Celkem aut zaparkovalo: 1
-Celkem aut odmítnuto: 0
-Průměrná doba parkování: 0 ms
-Historie dob parkování (ms): [0]
-=============================
-
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot arrive
-INFO: Car2 přijelo do parkoviště.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot arrive
-INFO: Car3 přijelo do parkoviště.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot tryPark
-INFO: Car1 zaparkovalo.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot tryPark
-INFO: Car2 zaparkovalo.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot tryPark
-INFO: Car3 bylo odmítnuto (čekalo příliš dlouho).
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot tryPark
-INFO: Car1 zaparkovalo.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot arrive
-INFO: Car1 přijelo do parkoviště.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot arrive
-INFO: Car2 přijelo do parkoviště.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot tryPark
-INFO: Car1 zaparkovalo.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot tryPark
-INFO: Car2 zaparkovalo.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot leave
-INFO: Car1 odjelo.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot leave
-INFO: Car2 odjelo.
-lis 23, 2025 7:48:36 ODP. parking.ParkingLot leave
-INFO: =============================
-    STATISTIKY PARKOVISTE    
-=============================
-Celkem aut přijelo: 2
-Celkem aut zaparkovalo: 2
-Celkem aut odmítnuto: 0
-Průměrná doba parkování: 0 ms
-Historie dob parkování (ms): [0, 0]
+Total cars arrived: 2
+Total cars parked: 2
+Total cars rejected: 0
+Average parking duration: 0 ms
+Parking duration history (ms): [1, 0]
 =============================
 
